@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "file": "release-assets/v1.0.4/TRSSimulate.exe",
-  "sha256": "ff5ae583a99c091a0fc2d134ae3c3a253390e95ae0c7e6bfc278b591f72710bb",
-  "size": 38972928,
-  "installer": "release-assets/v1.0.4/TRS-Simulate-1.0.4-Setup-x64.exe",
-  "installer_sha256": "a62d59ff7d001deb59d7419e36260ae9b55fb31c19cf1272b7022438aba91f83",
-  "installer_size": 18142844,
-  "notes": "Програма завжди в темній темі, хай яка тема Windows."
+  "version": "1.0.5",
+  "file": "release-assets/v1.0.5/TRSSimulate.exe",
+  "sha256": "2ab82950c46eb412d56c8e1174f59f497ae50b48f2d30f483563f5e7f40c2b00",
+  "size": 38986240,
+  "installer": "release-assets/v1.0.5/TRS-Simulate-1.0.5-Setup-x64.exe",
+  "installer_sha256": "539f25e15311e1c2c09bae24e9d5833762719e88f0e7bb46cb09c97294ef2abf",
+  "installer_size": 18156411,
+  "notes": "Смуга похибки: сеанс нагріву рахується за трьома підборами моделі, на графіку й у підсумку видно розкид. Прогрів до сеансу (20, 45 або 90 с) у законі v2 і в симуляторі. Стенд порівняння законів нагріву."
 }

@@ -4,7 +4,7 @@
 
 ## Встановити
 
-**[Завантажити TRS Simulate 1.0.4](https://github.com/Vihten/trs_simulate_update/raw/main/release-assets/v1.0.4/TRS-Simulate-1.0.4-Setup-x64.exe)**
+**[Завантажити TRS Simulate 1.0.5](https://github.com/Vihten/trs_simulate_update/raw/main/release-assets/v1.0.5/TRS-Simulate-1.0.5-Setup-x64.exe)**
 
 Запустіть завантажений файл. Права адміністратора не потрібні: програма ставиться в теку користувача, ярлики з'являються в меню «Пуск» і на робочому столі. Windows може попередити про невідомого видавця, бо файл не підписаний: натисніть «Докладніше», потім «Виконати в будь-якому разі».
 
