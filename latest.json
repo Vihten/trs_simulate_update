@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "file": "release-assets/v1.0.3/TRSSimulate.exe",
-  "sha256": "32d25cf61d9e82908bad56f614df216be91c31bac4d3878b68360bc316f764fc",
+  "version": "1.0.4",
+  "file": "release-assets/v1.0.4/TRSSimulate.exe",
+  "sha256": "ff5ae583a99c091a0fc2d134ae3c3a253390e95ae0c7e6bfc278b591f72710bb",
   "size": 38972928,
-  "installer": "release-assets/v1.0.3/TRS-Simulate-1.0.3-Setup-x64.exe",
-  "installer_sha256": "e9881e27f987aa65916b46f237ac68e9c2b546290eafcd447fbcf897bdf958e8",
-  "installer_size": 18131571,
-  "notes": "Інсталятор і оновлення через нього. Падіння: власні параметри падіння з розрахунком у програмі, модуль нагрівача із засувом, лінзи, скло екрана, головна плата й картридж у моделі, 53 готові випадки на чотирьох підлогах. Нагрів: графік акумулятора, новий закон нагріву кодом. Власний рядок заголовка, сцена не стискається при зміні режиму."
+  "installer": "release-assets/v1.0.4/TRS-Simulate-1.0.4-Setup-x64.exe",
+  "installer_sha256": "a62d59ff7d001deb59d7419e36260ae9b55fb31c19cf1272b7022438aba91f83",
+  "installer_size": 18142844,
+  "notes": "Програма завжди в темній темі, хай яка тема Windows."
 }
