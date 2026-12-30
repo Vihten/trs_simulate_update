@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "file": "release-assets/v1.0.5/TRSSimulate.exe",
-  "sha256": "2ab82950c46eb412d56c8e1174f59f497ae50b48f2d30f483563f5e7f40c2b00",
-  "size": 38986240,
-  "installer": "release-assets/v1.0.5/TRS-Simulate-1.0.5-Setup-x64.exe",
-  "installer_sha256": "539f25e15311e1c2c09bae24e9d5833762719e88f0e7bb46cb09c97294ef2abf",
-  "installer_size": 18156411,
-  "notes": "Смуга похибки: сеанс нагріву рахується за трьома підборами моделі, на графіку й у підсумку видно розкид. Прогрів до сеансу (20, 45 або 90 с) у законі v2 і в симуляторі. Стенд порівняння законів нагріву."
+  "version": "1.0.6",
+  "file": "release-assets/v1.0.6/TRSSimulate.exe",
+  "sha256": "99a397c920a596f369bef5174b3925a7716b0d8fb6718fcaaeadafc521404785",
+  "size": 38986752,
+  "installer": "release-assets/v1.0.6/TRS-Simulate-1.0.6-Setup-x64.exe",
+  "installer_sha256": "d4795790c7a375da12b6bc47baec0cd8ea9e112594c0616a89c6e1a0452d2b21",
+  "installer_size": 18130250,
+  "notes": "Вікно з приладом більше у віконному режимі: графіки з вкладки «Як покращити» більше не потрапляють у картку акумулятора й не роздувають нижній ряд; у невисокому вікні графіки нижчі."
 }
